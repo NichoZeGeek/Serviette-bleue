@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "me": { "name": "Moi", "email": "moi@exemple.fr" },
+  "people": [
+    { "id": "p_thomas", "name": "Thomas", "relation": "Copain d'enfance", "category": "amis", "color": "#FF9A66", "notes": "Fan de plongée. A déjà DEUX serviettes de plage bleues." },
+    { "id": "p_lea", "name": "Léa", "relation": "Amie", "category": "amis", "color": "#FFD23F", "notes": "" },
+    { "id": "p_hugo", "name": "Hugo", "relation": "Ami", "category": "amis", "color": "#F6C445", "notes": "" },
+    { "id": "p_maman", "name": "Maman", "relation": "Mère", "category": "famille", "color": "#FF8FAB", "notes": "Aime l'aquarelle et les jardins." },
+    { "id": "p_camille", "name": "Camille", "relation": "Collègue", "category": "collegues", "color": "#3FC1C9", "notes": "" },
+    { "id": "p_papy", "name": "Papy Jean", "relation": "Grand-père", "category": "famille", "color": "#9AD0F5", "notes": "Collectionne les bières artisanales." }
+  ],
+  "groups": [
+    { "id": "g_leahugo", "name": "Léa & Hugo", "kind": "couple", "memberIds": ["p_lea", "p_hugo"] },
+    { "id": "g_famille", "name": "Famille proche", "kind": "groupe", "memberIds": ["p_maman", "p_papy"] }
+  ],
+  "dates": [
+    { "id": "d_1", "ownerId": "p_thomas", "label": "Anniversaire", "kind": "anniversaire", "day": 14, "month": 12, "year": 1990, "recurring": true, "remindDays": 14 },
+    { "id": "d_2", "ownerId": "p_thomas", "label": "Fête (Saint Thomas)", "kind": "fete", "day": 3, "month": 7, "year": null, "recurring": true, "remindDays": 3 },
+    { "id": "d_3", "ownerId": "p_thomas", "label": "Notre rencontre en colo", "kind": "custom", "day": 2, "month": 9, "year": 1998, "recurring": true, "remindDays": 0 },
+    { "id": "d_4", "ownerId": "p_lea", "label": "Anniversaire", "kind": "anniversaire", "day": 22, "month": 4, "year": 1992, "recurring": true, "remindDays": 14 },
+    { "id": "d_5", "ownerId": "p_hugo", "label": "Anniversaire", "kind": "anniversaire", "day": 9, "month": 10, "year": 1991, "recurring": true, "remindDays": 14 },
+    { "id": "d_6", "ownerId": "g_leahugo", "label": "Crémaillère", "kind": "custom", "day": 6, "month": 12, "year": 2026, "recurring": false, "remindDays": 7 },
+    { "id": "d_7", "ownerId": "g_leahugo", "label": "Anniversaire de mariage", "kind": "custom", "day": 12, "month": 7, "year": 2025, "recurring": true, "remindDays": 14 },
+    { "id": "d_8", "ownerId": "p_maman", "label": "Anniversaire", "kind": "anniversaire", "day": 18, "month": 3, "year": 1962, "recurring": true, "remindDays": 21 },
+    { "id": "d_9", "ownerId": "p_maman", "label": "Noël", "kind": "fete", "day": 25, "month": 12, "year": null, "recurring": true, "remindDays": 30 },
+    { "id": "d_10", "ownerId": "p_camille", "label": "Anniversaire", "kind": "anniversaire", "day": 3, "month": 2, "year": null, "recurring": true, "remindDays": 7 },
+    { "id": "d_11", "ownerId": "p_papy", "label": "Anniversaire", "kind": "anniversaire", "day": 1, "month": 3, "year": 1941, "recurring": true, "remindDays": 21 },
+    { "id": "d_12", "ownerId": "p_papy", "label": "Noël", "kind": "fete", "day": 25, "month": 12, "year": null, "recurring": true, "remindDays": 30 }
+  ],
+  "ideas": [
+    { "id": "i_1", "title": "Masque & tuba", "price": 45, "note": "Il part en Crète en juin", "url": "", "recipientIds": ["p_thomas"], "createdAt": "2026-10-02" },
+    { "id": "i_2", "title": "Atelier poterie", "price": 60, "note": "À offrir à plusieurs", "url": "", "recipientIds": ["p_thomas", "p_camille"], "createdAt": "2026-09-15" },
+    { "id": "i_3", "title": "Coffret bières locales", "price": 35, "note": "Brasserie du port", "url": "", "recipientIds": ["p_thomas", "p_papy"], "createdAt": "2026-11-01" },
+    { "id": "i_4", "title": "Plante grimpante", "price": 30, "note": "Pour le nouveau balcon", "url": "", "recipientIds": ["p_lea", "p_hugo"], "createdAt": "2026-11-10" },
+    { "id": "i_5", "title": "Week-end surf", "price": 150, "note": "Cagnotte à lancer", "url": "", "recipientIds": ["p_lea", "p_hugo", "p_thomas"], "createdAt": "2026-08-20" },
+    { "id": "i_6", "title": "Cours d'aquarelle", "price": 80, "note": "Elle en parle depuis des mois", "url": "", "recipientIds": ["p_maman"], "createdAt": "2026-07-04" },
+    { "id": "i_7", "title": "Livre de recettes du monde", "price": 25, "note": "", "url": "", "recipientIds": ["p_papy"], "createdAt": "2026-10-28" }
+  ],
+  "gifts": [
+    { "id": "c_1", "title": "Serviette de plage bleue", "date": "2025-12-14", "occasion": "Anniversaire", "recipientIds": ["p_thomas"], "with": "", "price": 25 },
+    { "id": "c_2", "title": "Gourde isotherme", "date": "2024-12-25", "occasion": "Noël", "recipientIds": ["p_thomas"], "with": "Léa & Hugo", "price": 30 },
+    { "id": "c_3", "title": "Serviette de plage bleue", "date": "2024-12-14", "occasion": "Anniversaire", "recipientIds": ["p_thomas"], "with": "", "price": 25 },
+    { "id": "c_4", "title": "Jeu de société coopératif", "date": "2023-12-14", "occasion": "Anniversaire", "recipientIds": ["p_thomas"], "with": "", "price": 35 },
+    { "id": "c_5", "title": "Service à raclette", "date": "2025-07-12", "occasion": "Mariage", "recipientIds": ["p_lea", "p_hugo"], "with": "Julie", "price": 90 },
+    { "id": "c_6", "title": "Bouquet + brunch", "date": "2026-05-31", "occasion": "Fête des mères", "recipientIds": ["p_maman"], "with": "Julie", "price": 70 },
+    { "id": "c_7", "title": "Écharpe en laine", "date": "2025-12-25", "occasion": "Noël", "recipientIds": ["p_papy"], "with": "", "price": 40 },
+    { "id": "c_8", "title": "Carnet de croquis", "date": "2026-02-03", "occasion": "Anniversaire", "recipientIds": ["p_camille"], "with": "", "price": 18 }
+  ],
+  "shares": [
+    { "id": "s_1", "name": "Julie (ma sœur)", "email": "julie@exemple.fr", "role": "lecture", "personIds": [], "groupIds": ["g_famille", "g_leahugo"], "include": { "ideas": true, "gifts": false, "dates": true } },
+    { "id": "s_2", "name": "Marc D.", "email": "marc@exemple.fr", "role": "edition", "personIds": ["p_thomas"], "groupIds": [], "include": { "ideas": true, "gifts": true, "dates": true } }
+  ]
+}
